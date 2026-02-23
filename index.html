@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <form id="registration-form">
+        <h1>REGISTER</h1>
+
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="username" placeholder="Enter Username" />
+          <large></large>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="text" id="email" placeholder="Enter Email" />
+          <large></large>
+        </div>
+
+        <!-- PASSWORD FIELD -->
+        <div class="form-group">
+          <label>Password</label>
+
+          <div class="password-box">
+            <input type="password" id="password" placeholder="Enter Password" />
+            <span id="togglePassword" class="eye">👁</span>
+          </div>
+
+          <div class="strength-wrapper">
+            <div class="strength-bar">
+              <div id="strengthFill"></div>
+            </div>
+            <span id="strengthText">Weak</span>
+          </div>
+
+          <div class="rules">
+            <p id="len">8 character minimum</p>
+            <p id="lower">one lowercase letter</p>
+            <p id="upper">one uppercase letter</p>
+            <p id="num">one number</p>
+            <p id="special">one special symbol</p>
+          </div>
+
+          <large></large>
+        </div>
+
+        <!-- CONFIRM PASSWORD -->
+        <div class="form-group">
+          <label>Confirm Password</label>
+
+          <div class="password-box">
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm Password"
+            />
+            <span class="eye" id="toggleConfirm">👁</span>
+          </div>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

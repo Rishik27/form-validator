@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ebc75e;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #000000;
+  border-radius: 8px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 1.2rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+  font-weight: bold;
+}
+
+input {
+  border: 2px solid #f0f0f0;
+  border-radius: 4px;
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+large {
+  visibility: hidden;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+  font-size: 12px;
+}
+
+button {
+  cursor: pointer;
+  background: #3498db;
+  border: none;
+  color: white;
+  display: block;
+  font-size: 1rem;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 4px;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #4bd030;
+}
+
+.form-group.error input {
+  border-color: #e74c3c;
+}
+
+.form-group.success input {
+  border-color: #2ecc71;
+}
+
+.form-group.error large {
+  visibility: visible;
+  color: #e74c3c;
+}
+
+.password-box{
+    position:relative;
+}
+
+.eye{
+    position:absolute;
+    right:15px;
+    top : 15px;
+    cursor:pointer;
+    z-index:20;          /* ← ensures it sits above input */
+    user-select:none;
+}
+
+.strength-wrapper{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:8px;
+}
+
+.strength-bar{
+    flex:1;
+    height:6px;
+    background:#ddd;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+#strengthFill{
+    height:100%;
+    width:20%;
+    background:red;
+    transition:.3s;
+}
+
+#strengthText{
+    font-size:13px;
+    font-weight:600;
+    color: greenyellow ;        /* ← ensures visible text */
+    min-width:60px;
+}
+
+.rules{
+    background:#f7f7f7;
+    padding:10px;
+    margin-top:8px;
+    border-radius:6px;
+    font-size:13px;
+}
+
+.rules p{
+    color:red;
+    margin:3px 0;
+}
+
+.rules p.valid{
+    color:green;
+}
